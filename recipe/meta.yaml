@@ -3,7 +3,7 @@
 
 package:
   name: r-disordr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 01e6e4f0eecb3faf4239277d5a9594c421203f63dee07ff9ad2085e21a9f2691
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
